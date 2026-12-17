@@ -96,8 +96,8 @@
         "catalog",
         "meta"
       ],
-      "enabled": false,
-      "autoUpdate": false,
+      "enabled": true,
+      "autoUpdate": true,
       "priority": 60,
       "trustedDomains": [
         "v3-channels.strem.io"
@@ -131,8 +131,8 @@
         "catalog",
         "meta"
       ],
-      "enabled": false,
-      "autoUpdate": false,
+      "enabled": true,
+      "autoUpdate": true,
       "priority": 54,
       "trustedDomains": [
         "trakt.dexter21767.com"
@@ -147,8 +147,8 @@
       "resources": [
         "stream"
       ],
-      "enabled": false,
-      "autoUpdate": false,
+      "enabled": true,
+      "autoUpdate": true,
       "priority": 50,
       "trustedDomains": [
         "torrentio.strem.fun"
@@ -163,8 +163,8 @@
       "resources": [
         "stream"
       ],
-      "enabled": false,
-      "autoUpdate": false,
+      "enabled": true,
+      "autoUpdate": true,
       "priority": 45,
       "trustedDomains": [
         "comet.elfhosted.com"
@@ -181,8 +181,8 @@
         "stream",
         "meta"
       ],
-      "enabled": false,
-      "autoUpdate": false,
+      "enabled": true,
+      "autoUpdate": true,
       "priority": 40,
       "trustedDomains": [
         "mediafusion.elfhosted.com"
