@@ -38,20 +38,19 @@
       ]
     },
     {
-      "id": "org.stremio.pubdomainmovies",
-      "name": "Public Domain Movies",
-      "version": "1.0.0",
+     "id": "com.stremio.torrentio.addon",
+      "name": "Torrentio",
+      "version": "0.0.15",
       "type": "stream",
-      "manifestUrl": "https://caching.stremio.net/publicdomainmovies.now.sh/manifest.json",
+      "manifestUrl": "https://torrentio.strem.fun/manifest.json",
       "resources": [
-        "catalog",
         "stream"
       ],
       "enabled": true,
       "autoUpdate": true,
-      "priority": 80,
+      "priority": 50,
       "trustedDomains": [
-        "caching.stremio.net"
+        "torrentio.strem.fun"
       ]
     },
     {
@@ -139,19 +138,20 @@
       ]
     },
     {
-      "id": "com.stremio.torrentio.addon",
-      "name": "Torrentio",
-      "version": "0.0.15",
+       "id": "org.stremio.pubdomainmovies",
+      "name": "Public Domain Movies",
+      "version": "1.0.0",
       "type": "stream",
-      "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+      "manifestUrl": "https://caching.stremio.net/publicdomainmovies.now.sh/manifest.json",
       "resources": [
+        "catalog",
         "stream"
       ],
       "enabled": true,
       "autoUpdate": true,
-      "priority": 50,
+      "priority": 80,
       "trustedDomains": [
-        "torrentio.strem.fun"
+        "caching.stremio.net"
       ]
     },
     {
