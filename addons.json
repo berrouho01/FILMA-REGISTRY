@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 4,
+  "generatedAt": "2026-12-18T14:14:00Z",
+  "minimumAppVersion": "1.0.0",
+  "providers": [
+    {
+      "id": "com.linvo.cinemeta",
+      "name": "Cinemeta",
+      "version": "3.0.14",
+      "type": "metadata",
+      "manifestUrl": "https://v3-cinemeta.strem.io/manifest.json",
+      "resources": [
+        "catalog",
+        "meta"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 100,
+      "trustedDomains": [
+        "v3-cinemeta.strem.io"
+      ]
+    },
+    {
+      "id": "org.stremio.opensubtitlesv3",
+      "name": "OpenSubtitles v3",
+      "version": "1.0.0",
+      "type": "subtitles",
+      "manifestUrl": "https://opensubtitles-v3.strem.io/manifest.json",
+      "resources": [
+        "subtitles"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 90,
+      "trustedDomains": [
+        "opensubtitles-v3.strem.io"
+      ]
+    },
+    {
+      "id": "org.stremio.pubdomainmovies",
+      "name": "Public Domain Movies",
+      "version": "1.0.0",
+      "type": "stream",
+      "manifestUrl": "https://caching.stremio.net/publicdomainmovies.now.sh/manifest.json",
+      "resources": [
+        "catalog",
+        "stream"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 80,
+      "trustedDomains": [
+        "caching.stremio.net"
+      ]
+    },
+    {
+      "id": "org.stremio.watchhub",
+      "name": "WatchHub",
+      "version": "1.15.0",
+      "type": "stream",
+      "manifestUrl": "https://watchhub.strem.io/manifest.json",
+      "resources": [
+        "stream"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 70,
+      "trustedDomains": [
+        "watchhub.strem.io"
+      ]
+    },
+    {
+      "id": "org.stremio.cinemeta-catalogs-christmaspopular",
+      "name": "Christmas Movies",
+      "version": "1.0.0",
+      "type": "catalog",
+      "manifestUrl": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
+      "resources": [
+        "catalog"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 65,
+      "trustedDomains": [
+        "cinemeta-catalogs.strem.io"
+      ]
+    },
+    {
+      "id": "com.linvo.stremiochannels",
+      "name": "YouTube",
+      "version": "1.30.7",
+      "type": "catalog",
+      "manifestUrl": "https://v3-channels.strem.io/manifest.json",
+      "resources": [
+        "catalog",
+        "meta"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 60,
+      "trustedDomains": [
+        "v3-channels.strem.io"
+      ]
+    },
+    {
+      "id": "com.stremio.torrentio.addon",
+      "name": "Torrentio Lite",
+      "version": "0.0.15",
+      "type": "stream",
+      "manifestUrl": "https://torrentio.strem.fun/lite/manifest.json",
+      "resources": [
+        "stream"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 50,
+      "trustedDomains": [
+        "torrentio.strem.fun"
+      ]
+    },
+    {
+      "id": "comet.elfhosted.com",
+      "name": "Comet | ElfHosted",
+      "version": "2.0.0",
+      "type": "stream",
+      "manifestUrl": "https://comet.elfhosted.com/eyJtYXhSZXN1bHRzUGVyUmVzb2x1dGlvbiI6MCwibWF4U2l6ZSI6MCwiY2FjaGVkT25seSI6ZmFsc2UsInNvcnRDYWNoZWRVbmNhY2hlZFRvZ2V0aGVyIjpmYWxzZSwicmVtb3ZlVHJhc2giOnRydWUsInJlc3VsdEZvcm1hdCI6WyJhbGwiXSwiZGVicmlkU2VydmljZXMiOltdLCJlbmFibGVUb3JyZW50IjpmYWxzZSwiZGVkdXBsaWNhdGVTdHJlYW1zIjpmYWxzZSwic2NyYXBlRGVicmlkQWNjb3VudFRvcnJlbnRzIjpmYWxzZSwiZGVicmlkU3RyZWFtUHJveHlQYXNzd29yZCI6IiIsImxhbmd1YWdlcyI6eyJyZXF1aXJlZCI6W10sImFsbG93ZWQiOltdLCJleGNsdWRlIjpbXSwicHJlZmVycmVkIjpbXX0sInJlc29sdXRpb25zIjp7fSwib3B0aW9ucyI6eyJyZW1vdmVfcmFua3NfdW5kZXIiOi0xMDAwMDAwMDAwMCwiYWxsb3dfZW5nbGlzaF9pbl9sYW5ndWFnZXMiOmZhbHNlLCJyZW1vdmVfdW5rbm93bl9sYW5ndWFnZXMiOmZhbHNlfX0=/manifest.json",
+      "resources": [
+        "stream"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 45,
+      "trustedDomains": [
+        "comet.elfhosted.com"
+      ]
+    },
+    {
+      "id": "org.stremio.opensubtitles",
+      "name": "OpenSubtitles v1",
+      "version": "1.0.0",
+      "type": "subtitles",
+      "manifestUrl": "https://opensubtitles.strem.io/stremio/v1",
+      "resources": [
+        "subtitles"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 85,
+      "trustedDomains": [
+        "opensubtitles.strem.io"
+      ]
+    },
+    {
+      "id": "local-addon",
+      "name": "Local Add-on",
+      "version": "1.0.0",
+      "type": "stream",
+      "manifestUrl": "http://127.0.0.1:11470/local-addon/manifest.json",
+      "resources": [
+        "stream"
+      ],
+      "enabled": true,
+      "autoUpdate": true,
+      "priority": 95,
+      "trustedDomains": [
+        "127.0.0.1"
+      ]
+    }
+  ]
+}
